@@ -1,0 +1,17 @@
+{
+  "name": "Состояния D&D",
+  "version": "1.15.0",
+  "manifest_version": 1,
+  "description": "Состояния D&D 5e на токенах.",
+  "icon": "https://bakondabur.github.io/dnd_owlbear_extensions/conditions/icon.png",
+  "author": "Георгий",
+  "homepage_url": "https://5e14.ttg.club",
+  "action": {
+    "title": "Состояния",
+    "icon": "https://bakondabur.github.io/dnd_owlbear_extensions/conditions/icon.png",
+    "popover": "https://bakondabur.github.io/dnd_owlbear_extensions/conditions/index.html?sheet=1",
+    "height": 470,
+    "width": 260
+  },
+  "background_url": "https://bakondabur.github.io/dnd_owlbear_extensions/conditions/background.html"
+}
