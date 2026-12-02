@@ -1,11 +1,11 @@
 {
   "name": "Состояния D&D",
-  "version": "1.15.0",
+  "version": "1.15.1",
   "manifest_version": 1,
   "description": "Состояния D&D 5e на токенах.",
   "icon": "https://bakondabur.github.io/dnd_owlbear_extensions/conditions/icon.png",
   "author": "Георгий",
-  "homepage_url": "https://5e14.ttg.club",
+  "homepage_url": "https://bakondabur.github.io/dnd_owlbear_extensions/conditions/",
   "action": {
     "title": "Состояния",
     "icon": "https://bakondabur.github.io/dnd_owlbear_extensions/conditions/icon.png",
