@@ -1,0 +1,17 @@
+{
+  "name": "Трекер инициативы",
+  "version": "1.2.0",
+  "manifest_version": 1,
+  "description": "Очередь боя: зелёные квадраты — герои, красные — враги. Бросок инициативы, раунды и текущий ход.",
+  "icon": "https://bakondabur.github.io/dnd_owlbear_extensions/initiative/icon.png",
+  "author": "Георгий",
+  "homepage_url": "https://bakondabur.github.io/dnd_owlbear_extensions/initiative/",
+  "action": {
+    "title": "Инициатива",
+    "icon": "https://bakondabur.github.io/dnd_owlbear_extensions/initiative/icon.png",
+    "popover": "https://bakondabur.github.io/dnd_owlbear_extensions/initiative/index.html?tracker=1",
+    "height": 620,
+    "width": 340
+  },
+  "background_url": "https://bakondabur.github.io/dnd_owlbear_extensions/initiative/background.html"
+}
