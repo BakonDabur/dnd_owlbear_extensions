@@ -1,6 +1,6 @@
 {
   "name": "Состояния D&D",
-  "version": "1.16.35",
+  "version": "1.16.36",
   "manifest_version": 1,
   "description": "Состояния D&D 5e на токенах.",
   "icon": "https://bakondabur.github.io/dnd_owlbear_extensions/conditions/icon.png",
@@ -13,5 +13,5 @@
     "height": 470,
     "width": 260
   },
-  "background_url": "https://bakondabur.github.io/dnd_owlbear_extensions/conditions/background.html?dbg=1&v=1.16.35"
+  "background_url": "https://bakondabur.github.io/dnd_owlbear_extensions/conditions/background.html?dbg=1&v=1.16.36"
 }
