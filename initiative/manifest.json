@@ -1,6 +1,6 @@
 {
   "name": "Трекер инициативы",
-  "version": "1.3.1",
+  "version": "1.3.2",
   "manifest_version": 1,
   "description": "Очередь боя: герои — зелёные, враги — красные. Инициатива, раунды, текущий ход, блокировка хода (крест).",
   "icon": "https://bakondabur.github.io/dnd_owlbear_extensions/initiative/icon.png",
